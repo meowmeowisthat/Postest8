@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "861359545370",
+    "firebase_url": "https://postest8-4b6f6-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "postest8-4b6f6",
+    "storage_bucket": "postest8-4b6f6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:861359545370:android:01feccad17e608449dc5a3",
+        "android_client_info": {
+          "package_name": "com.sucy.mytodoapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCl7LgFT31kvwqlr18wac7jU8xRhrj0UKo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
